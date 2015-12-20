@@ -1,5 +1,5 @@
 # Fullcontact-gin wiki
 
-* Add emails
-* Process emails
-* Send message to kafka
+* [Add emails](add-emails)
+* [Process emails](process-emails)
+* [Send message to kafka](send-message-to-kafka)
