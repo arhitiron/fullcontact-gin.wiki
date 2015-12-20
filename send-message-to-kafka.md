@@ -3,6 +3,7 @@ Send message to kafka
 Url: {baseUrl}api/v1/handle-person   
 Method: POST
 
+Request example:   
 ```json
 {
   "status": 200,
