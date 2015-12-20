@@ -3,6 +3,7 @@ Add person emails which could be processed
 Url: {baseUrl}/api/v1/persons   
 Method: POST
 
+Request example:   
 ```json
 [
   {
